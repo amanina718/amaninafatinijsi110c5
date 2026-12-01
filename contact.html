@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Amanina Fatini">
+<meta name="description" content="Contact of Amanina Fatini, UiTM IMD318 project">
+<title>Contact | Amanina Fatini</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MULTI-LAYERED ANIMATED 3D BACKGROUND (DEEP TEAL & MUTED SAND) -->
+<canvas id="bgMotionCanvas" aria-hidden="true"></canvas>
+<div class="bg-perspective-floor" aria-hidden="true"></div>
+<div class="bg-geo-layer" aria-hidden="true">
+  <div class="bg-halo h1"></div>
+  <div class="bg-halo h2"></div>
+  <div class="bg-diamond d1"></div>
+  <div class="bg-diamond d2"></div>
+</div>
+<div class="ambient-orb orb-1" aria-hidden="true"></div>
+<div class="ambient-orb orb-2" aria-hidden="true"></div>
+<div class="ambient-orb orb-3" aria-hidden="true"></div>
+
+<div class="app" id="top">
+
+  <!-- ===== TOP EDITORIAL NAVIGATION BAR ===== -->
+  <header class="top-nav-wrap">
+    <nav class="top-nav" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">AF.</span>
+        <span class="brand-text">
+          <strong>AMANINA FATINI</strong>
+          <small>Personal Folio &middot; 2026</small>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav" href="index.html"><span class="num">01</span>Home</a>
+        <a class="nav" href="biodata.html"><span class="num">02</span>Bio</a>
+        <a class="nav" href="experience.html"><span class="num">03</span>Exp</a>
+        <a class="nav" href="education.html"><span class="num">04</span>Edu</a>
+        <a class="nav" href="family.html"><span class="num">05</span>Family</a>
+        <a class="nav" href="gallery.html"><span class="num">06</span>Gallery</a>
+        <a class="nav on" href="contact.html" aria-current="page"><span class="num">07</span>Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="moodboard">
+
+      <!-- ===== SOCIAL CHANNELS (3D OVERLAPPING STACKED DECK) ===== -->
+      <section class="socials-deck-wrap" id="social-cards-sec" aria-labelledby="socials-h">
+        <div class="section-head-row">
+          <div>
+            <small>Chapter 07 &middot; Connect &amp; Channels</small>
+            <h1 id="socials-h">Social Channels</h1>
+          </div>
+          <div class="deck-nav-pills">
+            <button type="button" class="deck-pill active" data-select="0">01 Instagram</button>
+            <button type="button" class="deck-pill" data-select="1">02 TikTok</button>
+            <button type="button" class="deck-pill" data-select="2">03 Spotify</button>
+          </div>
+        </div>
+
+        <div class="deck-stage">
+          <div class="deck-stack" id="socialDeck">
+
+            <!-- CARD 0: INSTAGRAM (ins.webp) -->
+            <div class="deck-card pos-0" data-index="0" role="button" tabindex="0" aria-label="Instagram card">
+              <img class="deck-img" src="ins.webp" alt="Instagram">
+              <div class="deck-detail-sheet">
+                <span class="dd-tag">01 // INSTAGRAM</span>
+                <h2>@nnniinaa._</h2>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="dd-btn">Open Instagram &#8599;</a>
+                <button type="button" class="dd-close">Hide Details &times;</button>
+              </div>
+            </div>
+
+            <!-- CARD 1: TIKTOK (tiktok.avif) -->
+            <div class="deck-card pos-1" data-index="1" role="button" tabindex="0" aria-label="TikTok card">
+              <img class="deck-img" src="tiktok.avif" alt="TikTok">
+              <div class="deck-detail-sheet">
+                <span class="dd-tag">02 // TIKTOK</span>
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="dd-btn">Open TikTok &#8599;</a>
+                <button type="button" class="dd-close">Hide Details &times;</button>
+              </div>
+            </div>
+
+            <!-- CARD 2: SPOTIFY (spotify.png) -->
+            <div class="deck-card pos-2" data-index="2" role="button" tabindex="0" aria-label="Spotify card">
+              <img class="deck-img" src="spotify.png" alt="Spotify">
+              <div class="deck-detail-sheet">
+                <span class="dd-tag">03 // SPOTIFY</span>
+                <h2>Nina&rsquo;s Audio Rotation</h2>
+                <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" class="dd-btn">Open Spotify &#8599;</a>
+                <button type="button" class="dd-close">Hide Details &times;</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <p class="deck-caption">Click any card to bring forward &amp; reveal account link</p>
+      </section>
+
+      <!-- ===== FOOTER ===== -->
+      <footer class="mood-footer">
+        <div>
+          &copy; 2026 <b>AMANINA FATINI</b> (2024439162) &middot; Created for
+          <abbr title="Introduction to Web Content Management &amp; Design">IMD318</abbr>, UiTM.
+        </div>
+        <div>
+          Created: 1 October 2026 &middot; Last updated: 30 November 2026 &middot;
+          <a href="mailto:2024439162@student.uitm.edu.my">2024439162@student.uitm.edu.my</a> &middot; <a href="#top">Back to top &uarr;</a>
+        </div>
+      </footer>
+
+    </article>
+  </main>
+
+</div>
+
+<script>
+// ===== 1. 3D OVERLAPPING STACKED SOCIAL DECK LOGIC =====
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".deck-card"));
+  var pills = Array.prototype.slice.call(document.querySelectorAll(".deck-pill"));
+  var activeIdx = 0;
+
+  function renderDeck(frontIdx, openDetails) {
+    activeIdx = frontIdx;
+    cards.forEach(function (card, idx) {
+      card.classList.remove("pos-0", "pos-1", "pos-2", "show-details");
+      var relPos = (idx - frontIdx + 3) % 3;
+      card.classList.add("pos-" + relPos);
+      if (relPos === 0 && openDetails) {
+        card.classList.add("show-details");
+      }
+    });
+    pills.forEach(function (pill, idx) {
+      pill.classList.toggle("active", idx === frontIdx);
+    });
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener("click", function (e) {
+      if (e.target.closest("a") || e.target.closest(".dd-close")) return;
+      var idx = parseInt(card.getAttribute("data-index"), 10);
+      if (idx === activeIdx) {
+        card.classList.toggle("show-details");
+      } else {
+        renderDeck(idx, true);
+      }
+    });
+  });
+
+  document.querySelectorAll(".dd-close").forEach(function (btn) {
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var card = btn.closest(".deck-card");
+      if (card) card.classList.remove("show-details");
+    });
+  });
+
+  pills.forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      var idx = parseInt(pill.getAttribute("data-select"), 10);
+      renderDeck(idx, true);
+    });
+  });
+})();
+
+// ===== 2. LIVE ANIMATED 3D BACKGROUND =====
+(function () {
+  var canvas = document.getElementById("bgMotionCanvas");
+  var ctx = canvas.getContext("2d");
+  var particles = [];
+  var mouse = { x: window.innerWidth * 0.5, y: window.innerHeight * 0.5 };
+  var waveTime = 0;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  resizeCanvas();
+  window.addEventListener("resize", resizeCanvas);
+  window.addEventListener("mousemove", function (e) {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+  });
+
+  for (var p = 0; p < 68; p++) {
+    particles.push({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      r: Math.random() * 2.2 + 0.6,
+      vx: (Math.random() - 0.5) * 0.35,
+      vy: -Math.random() * 0.42 - 0.12,
+      pulse: Math.random() * Math.PI * 2,
+      baseA: Math.random() * 0.55 + 0.2
+    });
+  }
+
+  function renderBg() {
+    var w = canvas.width;
+    var h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
+    waveTime += 0.012;
+
+    for (var line = 0; line < 4; line++) {
+      ctx.beginPath();
+      var baseY = h * (0.22 + line * 0.19);
+      for (var x = 0; x <= w; x += 28) {
+        var y =
+          baseY +
+          Math.sin(x * 0.0028 + waveTime + line * 1.3) * 42 +
+          Math.cos(x * 0.005 - waveTime * 0.8) * 18;
+        if (x === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = "rgba(223, 204, 176, " + (0.08 - line * 0.012) + ")";
+      ctx.lineWidth = 1.4;
+      ctx.stroke();
+    }
+
+    for (var i = 0; i < particles.length; i++) {
+      var pt = particles[i];
+      pt.x += pt.vx;
+      pt.y += pt.vy;
+      pt.pulse += 0.03;
+
+      if (pt.y < -12) pt.y = h + 12;
+      if (pt.x < -12) pt.x = w + 12;
+      if (pt.x > w + 12) pt.x = -12;
+
+      var alpha = pt.baseA + Math.sin(pt.pulse) * 0.22;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(245, 237, 224, " + Math.max(0.08, alpha).toFixed(2) + ")";
+      ctx.fill();
+
+      var dxM = pt.x - mouse.x;
+      var dyM = pt.y - mouse.y;
+      var distM = Math.sqrt(dxM * dxM + dyM * dyM);
+      if (distM < 165) {
+        ctx.beginPath();
+        ctx.moveTo(pt.x, pt.y);
+        ctx.lineTo(mouse.x, mouse.y);
+        ctx.strokeStyle = "rgba(245, 237, 224, " + ((1 - distM / 165) * 0.24).toFixed(2) + ")";
+        ctx.lineWidth = 0.9;
+        ctx.stroke();
+      }
+
+      for (var j = i + 1; j < particles.length; j++) {
+        var pt2 = particles[j];
+        var dx = pt.x - pt2.x;
+        var dy = pt.y - pt2.y;
+        var dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 115) {
+          ctx.beginPath();
+          ctx.moveTo(pt.x, pt.y);
+          ctx.lineTo(pt2.x, pt2.y);
+          ctx.strokeStyle = "rgba(223, 204, 176, " + ((1 - dist / 115) * 0.15).toFixed(2) + ")";
+          ctx.lineWidth = 0.7;
+          ctx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(renderBg);
+  }
+  requestAnimationFrame(renderBg);
+})();
+</script>
+</body>
+</html>
